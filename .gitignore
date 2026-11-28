@@ -1,0 +1,18 @@
+node_modules/
+npm-cache/
+dist/
+.git/
+*.exe
+.env
+.env.*
+
+# Local workspace folders & scratch files
+Git/
+Rag1/
+Refugee/
+Sanjitha_Portfolio.pdf
+WhatsApp Image*
+extract_pdf.js
+msgs.txt
+out.txt
+prompt.txt
